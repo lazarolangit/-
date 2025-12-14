@@ -1,0 +1,5 @@
+{
+  "name": "Chen Yun - Red Dream",
+  "description": "A high-performance 3D interactive visualization using React Three Fiber and InstancedMesh. Features a transition between a chaotic explosion and the crystallized name '陈运' in a red neon aesthetic.",
+  "requestFramePermissions": []
+}
